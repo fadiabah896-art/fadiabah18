@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.parfum{
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Titre */
+.namep{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* Images groupées */
+.name1, .name2, .name3{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Images responsive */
+.resp{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Vidéo section */
+.parfum2{
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.resp-video{
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+}
+
+
+/* Mode téléphone */
+@media (max-width: 600px){
+
+    .namep{
+        font-size: 40px;
+    }
+
+    .resp{
+        max-width: 350px;
+    }
+
+    .resp-video{
+        max-width: 100%;
+    }
+}
